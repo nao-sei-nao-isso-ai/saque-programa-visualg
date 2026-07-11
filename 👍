@@ -1,0 +1,23 @@
+algoritmo "saque programa"
+
+var
+  SaldoDisponivel : real
+ValorDoSaque : real
+inicio
+
+SaldoDisponivel<-1000
+
+escreval ("Informe o valor do Saque: ")
+leia (ValorDoSaque)
+se ValorDoSaque <= SaldoDisponivel entao
+SaldoDisponivel <- SaldoDisponivel - ValorDoSaque
+escreval ("Sacando R$ ", ValorDoSaque, ".")
+senao
+escreval ("O valor solicitado é maior que o valor disponível para saque!")
+fimse
+
+escreval ("Saldo disponível: R$ ", SaldoDisponivel)
+
+
+
+fimalgoritmo
